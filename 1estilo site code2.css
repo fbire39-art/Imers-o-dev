@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Roboto:wght@400;700&display=swap'); /* Importa fontes com estilo militar */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    --primary-color: #556B2F; /* Verde Oliva Escuro */
+    --text-color: #000000; /* preto */
+    --placeholder-color: #696969; /* Cinza escuro */
+    --bg-color: #E8E4C9; /* Bege/Cáqui claro */
+    --header-bg: #DCD9B9; /* Bege/Cáqui um pouco mais escuro */
+    --border-color: #A9A9A9; /* Cinza para bordas */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background: var(--bg-color); /* Define a cor de fundo usando uma variável */
+    color: var(--text-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Roboto", sans-serif; /* Fonte mais neutra para o corpo */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    padding: 2rem 1rem; /* Espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-around; /* Distribui os itens com espaço ao redor */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0; /* Posição do topo quando sticky */
+    background: var(--header-bg); /* Cor de fundo do cabeçalho */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 2px solid var(--primary-color); /* Borda inferior mais grossa e temática */
+    gap: 1rem; /* Espaçamento entre os elementos flex */
+}
+
+header h1 {
+    font-family: "Black Ops One", sans-serif; /* Fonte stencil para o título */
+    font-size: 2rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 400; /* Peso padrão da fonte importada */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+}
+
+.search-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.search-input {
+    /* Estado inicial: recolhido */
+    width: 0;
+    padding: 0.75rem 0;
+    border: none;
+    opacity: 0;
+    border-radius: 0; /* Bordas retas */
+    background: var(--header-bg); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Tamanho da fonte */
+    transition: all 0.4s ease-in-out; /* Adiciona uma transição suave para todas as propriedades */
+    color: var(--text-color); /* Cor do texto digitado */
+    cursor: pointer;
+}
+
+/* Estado ativo: expandido */
+.search-bar.active .search-input {
+    width: 30rem;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--border-color);
+    opacity: 1;
+    margin-right: .5rem;
+    cursor: text;
+}
+
+.search-input::placeholder {
+    font-size: 1.2rem; /* Tamanho da fonte do placeholder */
+    font-weight: 300; /* Peso da fonte do placeholder */
+    color: var(--placeholder-color); /* Cor do texto do placeholder */
+}
+
+.search-bar.active .search-input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--primary-color); /* Muda a cor da borda ao focar */
+    box-shadow: none; /* Remove a sombra de foco */
+}
+
+#botao-busca {
+    /* Estilo de botão de ícone */
+    width: 50px;
+    height: 50px;
+    padding: 0; 
+    border-radius: 0; /* Botão retangular */
+    border: none;
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    background-color: var(--primary-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    font-size: 1.5rem; /* Tamanho do ícone/emoji */
+    transition: all 0.3s ease;
+}
+
+#botao-busca:hover {
+    filter: brightness(1.1); /* Leve brilho ao passar o mouse */
+    box-shadow: none; /* Remove a sombra */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+}
+
+main {
+    flex: 1; /* Faz o main ocupar o espaço restante */
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+    width: 100%;
+    margin: 2rem auto; /* Centraliza e adiciona margem vertical */
+}
+
+article {
+    background: none; /* Sem cor de fundo */
+    border-radius: 0; /* Sem bordas arredondadas */
+    padding: 0 1rem; /* Espaçamento interno nos lados */ 
+    margin-bottom: 1.25rem; /* Margem inferior */
+    box-shadow: none; /* Sem sombra */
+    transition: all 0.2s ease; /* Transição suave */
+    border-bottom: 2px solid var(--border-color); /* Borda inferior mais marcada */
+    padding-bottom: 1.5rem; /* Espaçamento interno inferior */
+}
+
+article:hover {
+    transform: none; /* Remove o efeito de escala */
+    background-color: var(--header-bg); /* Muda o fundo ao passar o mouse */
+    cursor: pointer; /* Muda o cursor para uma mão */
+}
+
+article h2 {
+    font-family: "Black Ops One", sans-serif; /* Fonte stencil para os títulos dos cards */
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 400; /* Peso padrão da fonte importada */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor do texto */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    color: var(--text-color); /* Cor do texto */
+}
+
+article p strong {
+    color: var(--text-color); /* Cor do texto em negrito */
+    font-weight: 700; /* Peso da fonte mais forte */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.no-results-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+    padding: 3rem 1rem;
+}
+
+.footer {
+    margin-top: auto; /* Empurra o rodapé para o final do flex container (body) */
+    width: 100%; /* Largura total */
+    color: var(--text-color); /* Cor do texto */
+    background-color: var(--header-bg); /* Cor de fundo */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 2px solid var(--primary-color); /* Borda superior temática */
+    font-size: 0.8rem; /* Tamanho da fonte */
+}
+
+.footer-location {
+    color: var(--text-color); /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--text-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--primary-color); /* Muda a cor do link ao passar o mouse */
+}
+
+.loader {
+    border: 8px solid #f3f3f3; /* Cinza claro */
+    border-top: 8px solid var(--primary-color); /* Azul */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 5rem auto; /* Centraliza o loader na área de conteúdo */
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    /* Ajuste para a barra de busca ativa em telas menores */
+    .search-bar.active .search-input {
+        width: 90vw; /* Largura baseada na largura da viewport */
+        max-width: 400px; /* Evita que fique excessivamente largo */
+    }
+
+    .search-input { /* Estilos para o input em telas menores */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 0 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    .search-input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    .search-input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+    
+    .search-bar { /* Estilos para a div do cabeçalho em telas muito pequenas */
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Organiza em coluna */
+        gap: 0.5rem; /* Espaçamento entre os itens */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+}

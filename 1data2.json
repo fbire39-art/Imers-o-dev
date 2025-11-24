@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "Ensino Fundamental - Básico",
+        "descrição": "Conteúdo fundamental para o 9º ano, cobrindo as principais áreas do conhecimento como matemática e português.",
+        "materias": "Matemática, Português, Ciências, História, Inglês",
+        "link": "https://pt.khanacademy.org/math/pt-9-ano"
+    },
+    {
+        "nome": "Ensino Médio - Intermediário",
+        "descrição": "Aprofundamento em ciências exatas e humanas, preparando para os desafios do ensino médio.",
+        "materias": "Física, Química, Biologia, Literatura, Geografia",
+        "link": "https://brasilescola.uol.com.br/ensino-medio/"
+    },
+    {
+        "nome": "Pré-Vestibular e ENEM - Avançado",
+        "descrição": "Conteúdo focado na preparação para vestibulares e ENEM, com tópicos avançados e resolução de exercícios.",
+        "materias": "Redação, Filosofia, Sociologia, Atualidades",
+        "link": "https://descomplica.com.br/enem/"
+    },
+    {
+        "nome": "Introdução à Programação",
+        "descrição": "Aprenda os conceitos básicos de lógica de programação e comece a criar seus primeiros algoritmos.",
+        "materias": "Lógica, Algoritmos, JavaScript, Python",
+        "link": "https://www.freecodecamp.org/portuguese/learn/"
+    },
+    {
+        "nome": "Concurso ESA - Sargento do Exército",
+        "descrição": "Material completo e focado para o concurso da Escola de Sargentos das Armas (ESA). Inclui provas anteriores e guias de estudo.",
+        "materias": "Matemática, Português, História do Brasil, Geografia do Brasil, Inglês, Redação",
+        "link": "https://concursos.estrategia.com/portal/escolas-militares/exercito/esa/"
+    },
+    {
+        "nome": "Concurso EsPCEx - Cadete do Exército",
+        "descrição": "Prepare-se para o concurso da Escola Preparatória de Cadetes do Exército (EsPCEx) com conteúdo aprofundado e simulados.",
+        "materias": "Física, Química, Matemática, Português, Literatura, Inglês, História, Geografia",
+        "link": "https://estrategiamilitares.com.br/cursos/pacote-extensivo-espcex/"
+    },
+    {
+        "nome": "História Militar do Brasil e do Mundo",
+        "descrição": "Explore as grandes batalhas, estratégias e eventos que moldaram a história militar, desde a antiguidade até os conflitos modernos.",
+        "materias": "Guerras Mundiais, Guerra Fria, Batalha de Guararapes, Guerra do Paraguai, FEB",
+        "link": "https://www.historiadomundo.com.br/idade-contemporanea/primeira-guerra-mundial.htm"
+    },
+    {
+        "nome": "Preparo Físico - TFM",
+        "descrição": "Guias e dicas para atingir os índices exigidos no Teste de Aptidão Física (TAF) dos principais concursos militares.",
+        "materias": "Corrida, Barra fixa, Flexão de braços, Abdominal, Natação",
+        "link": "https://www.projetomilitar.com.br/taf-teste-de-aptidao-fisica-tudo-o-que-voce-precisa-saber/"
+    }
+]
